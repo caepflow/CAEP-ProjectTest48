@@ -1,0 +1,32 @@
+id: 74b2bd82-6703-4077-a80d-0314567f6f1b
+type: web-application
+name: WebApplication
+description: WebApplication example
+prefix: ca
+author: CodeArchitects
+target: angular@19
+architecture: single-page-application
+children:
+- id: 17bd83b6-bb0b-4bd1-8279-43c1cb2180e6
+  type: application
+- id: 2f08dac9-d254-49f3-8c98-4c5ca663805b
+  type: domain
+- id: 0bc97596-aed0-4e80-9ca2-e41c66a94726
+  type: scenario
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    container:
+      x: 639.5
+      y: 376
+    component:
+      x: 130.5
+      y: 321.5
+- namespace: c4modeler
+  name: boundary
+  value:
+    x: 140.5
+    y: 331.5
+    width: 281
+    height: 663

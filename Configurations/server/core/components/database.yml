@@ -1,0 +1,12 @@
+id: 8fe51207-5fa8-43a7-997c-f8168b68ad55
+type: database
+provider: sqlserver
+name: Database
+description: Example of database with SQL Server as provider
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    container:
+      x: 139.5
+      y: 376
